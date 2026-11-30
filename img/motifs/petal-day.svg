@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -57 50 54">
-  <!-- A single falling petal (pink cherry blossoms in daylight), made by tools/make_sakura.py. -->
   <defs><clipPath id="c"><path d="M0 -6C-14 -10 -23 -29 -18 -43C-15 -51 -7 -54 -3 -50L0 -44L3 -50C7 -54 15 -51 18 -43C23 -29 14 -10 0 -6Z"/></clipPath></defs>
   <g stroke-linejoin="round" stroke-linecap="round">
     <path fill="#ff92bd" d="M0 -6C-14 -10 -23 -29 -18 -43C-15 -51 -7 -54 -3 -50L0 -44L3 -50C7 -54 15 -51 18 -43C23 -29 14 -10 0 -6Z"/>
